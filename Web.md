@@ -1,3 +1,20 @@
+# gobuster
+
+```
+root@kali:/var/www/html# gobuster -u http://10.11.1.49/ -w /usr/share/golismero/wordlist/fuzzdb/Discovery/PredictableRes/CMS/drupal_plugins.fuzz.txt -s '200,204,301,302,307,403,500' -e
+
+Gobuster v1.1                OJ Reeves (@TheColonial)
+=====================================================
+[+] Mode         : dir
+[+] Url/Domain   : http://10.11.1.49/
+[+] Threads      : 10
+[+] Wordlist     : /usr/share/golismero/wordlist/fuzzdb/Discovery/PredictableRes/CMS/drupal_plugins.fuzz.txt
+[+] Status codes : 403,500,200,204,301,302,307
+[+] Expanded     : true
+=====================================================
+http://10.11.1.49/modules/aggregator/ (Status: 403)
+<snip>
+```
 # nikto
 ```
 root@kali:# nikto +host 10.11.1.49

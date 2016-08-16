@@ -1,0 +1,28 @@
+# nikto
+```
+root@kali:# nikto +host 10.11.1.49
+- Nikto v2.1.6
+---------------------------------------------------------------------------
++ Target IP:          10.11.1.49
++ Target Hostname:    10.11.1.49
++ Target Port:        80
++ Start Time:         2016-08-16 17:38:41 (GMT-4)
+---------------------------------------------------------------------------
+```
+
+# wfuzz
+```
+Examples: - wfuzz.py -c -z file,users.txt -z file,pass.txt --sc 200 http://www.site.com/log.asp?user=FUZZ&pass=FUZ2Z
+	  - wfuzz.py -c -z range,1-10 --hc=BBB http://www.site.com/FUZZ{something not there}
+	  - wfuzz.py --script=robots -z list,robots.txt http://www.webscantest.com/FUZZ
+```
+
+# wpscan (wordpress)
+```
+wpscan -u <IP>
+```
+
+# hydra
+```
+hydra -l admin -P /usr/share/wordlists/rockyou.txt <IP_ADDRESS> http-post-form "/wp-login.php:log=^USER^&pwd=^PASS^&submit=Submit:Incorrect"
+```

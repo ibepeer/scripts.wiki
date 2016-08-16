@@ -1,3 +1,5 @@
+https://github.com/mubix/post-exploitation/wiki/Linux-Post-Exploitation-Command-List#collecting_info
+
 ##### Table of Contents
 - [Collecting Information](#collecting_info)
     - [Blind Files](#blind_files)

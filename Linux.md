@@ -30,6 +30,7 @@ https://github.com/mubix/post-exploitation/wiki/Linux-Post-Exploitation-Command-
 <a name="blind_files"/>
 ### Blind Files
 things to pull when all you can do is blindly read like in LFI/dir traversal (Don’t forget %00!)
+Once on the system, dont forget about permissions on these files!!
 
 | File                      | Contents and Reason                               |
 | ------------------------- | ------------------------------------------------  |

